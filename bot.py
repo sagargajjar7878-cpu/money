@@ -175,7 +175,7 @@ async def stop(update: Update, context: ContextTypes.DEFAULT_TYPE):
     state["subscribers"].discard(update.effective_chat.id)
     await update.message.reply_text("Auto updates band karva ma aavya.")
 
-app = ApplicationBuilder().token(TOKEN).build()
+app = Application Builder().token(TOKEN).job_qu eue(JobQueue()).build()
 app.add_handler(CommandHandler("start", start))
 app.add_handler(CommandHandler("stop", stop))
 app.add_handler(CommandHandler("myid", myid))

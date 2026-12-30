@@ -4,7 +4,7 @@ import requests
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = "YOUR_BOT_TOKEN"
+TOKEN = "9026172487:AAGHL-IzM14GKTQgLX8wqwC8ggQpWj8dOn0"
 ALLOWED_USER_ID = 0
 
 API = "https://draw.ar-lottery01.com/WinGo/WinGo_30S/GetHistoryIssuePage.json"
@@ -179,7 +179,7 @@ app.add_handler(CommandHandler("start", start))
 app.add_handler(CommandHandler("stop", stop))
 app.add_handler(CommandHandler("myid", myid))
 app.add_handler(MessageHandler(filters.Sticker.ALL, get_sticker_id))
-app.job_queue.run_repeating(check_api, interval=3, first=1)
+app.job_queue.(check_api, interval=3, first=1)
 app.run_polling()
 import time
 import requests

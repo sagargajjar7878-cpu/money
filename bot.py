@@ -1,4 +1,4 @@
-bot.py
+
 import time
 import requests
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup

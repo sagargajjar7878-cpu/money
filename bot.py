@@ -179,7 +179,7 @@ app.add_handler(CommandHandler("start", start))
 app.add_handler(CommandHandler("stop", stop))
 app.add_handler(CommandHandler("myid", myid))
 app.add_handler(MessageHandler(filters.Sticker.ALL, get_sticker_id))
-app.job_queue.(check_api, interval=3, first=1)
+
 app.run_polling()
 import time
 import requests
